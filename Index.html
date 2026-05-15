@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lic. Pablo Puerta Basaldúa - Enfermería Profesional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
+        }
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background-color: #25d366;
+            color: white;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 16px;
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+            z-index: 100;
+            padding: 14px 28px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 2px solid white;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.08);
+            background-color: #20ba5a;
+        }
+        /* Ajuste de imagen: Centrado absoluto y proporciones perfectas */
+        .profile-img {
+            width: 280px;
+            height: 280px;
+            object-fit: cover;
+            object-position: center top;
+            border-radius: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            border: 8px solid white;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Encabezado -->
+    <header class="hero-gradient text-white pt-20 pb-40 px-6 relative overflow-hidden text-center">
+        <div class="max-w-4xl mx-auto relative z-10">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-3 tracking-tight">Lic. Pablo Puerta Basaldúa</h1>
+            <p class="text-xl md:text-2xl font-semibold opacity-90 mb-8 tracking-wide">Matrícula Nacional N° 72100</p>
+            <div class="inline-block bg-white/20 px-8 py-3 rounded-full text-lg font-bold backdrop-blur-sm border border-white/40 shadow-lg italic">
+                ¡Su consulta no molesta!
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Sobre Mí -->
+    <section class="max-w-5xl mx-auto -mt-24 px-6 mb-24 relative z-20">
+        <div class="bg-white rounded-[2.5rem] shadow-2xl p-8 md:p-12 border border-slate-100">
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="w-full md:w-auto flex justify-center flex-shrink-0">
+                    <img src="IMG_20260514_135514416.jpg" alt="Lic. Pablo Puerta Basaldúa" class="profile-img">
+                </div>
+                
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl font-bold text-blue-700 mb-6 flex items-center justify-center md:justify-start gap-3">
+                        <i class="fa-solid fa-user-check text-blue-400"></i> Sobre mí
+                    </h2>
+                    <p class="text-lg leading-relaxed text-slate-600 mb-4">
+                        Soy <strong>Licenciado en Enfermería con más de 15 años de profesión</strong> en la atención de pacientes adultos en unidades de alta complejidad (UTI, UCO y Guardia).
+                    </p>
+                    <p class="text-lg leading-relaxed text-slate-600 mb-4">
+                        Formado en la <strong>Universidad del Salvador</strong>, mi experiencia en instituciones líderes como la <strong>Clínica Bazterrica</strong> y el <strong>Sanatorio Güemes</strong> avala mi compromiso con la seguridad del paciente.
+                    </p>
+                    <p class="text-lg leading-relaxed text-blue-600 font-semibold italic">
+                        "Brindo cuidado clínico de excelencia y calidez humana directamente en su domicilio."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Profesionales Completos -->
+    <section id="servicios" class="max-w-6xl mx-auto px-6 mb-24">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-slate-800 mb-4">Servicios Profesionales</h2>
+            <div class="w-20 h-1.5 bg-blue-500 mx-auto mb-6 rounded-full"></div>
+            <p class="text-slate-500 text-xl">Atención hospitalaria personalizada con rigor clínico.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Servicio 1 -->
+            <div class="service-card bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center">
+                <div class="w-16 h-16 bg-red-50 text-red-500 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fa-solid fa-heart-pulse text-3xl"></i>
+                </div>
+                <h4 class="text-xl font-bold mb-3">Signos Vitales</h4>
+                <p class="text-slate-500">Monitoreo preciso de presión arterial, frecuencia cardíaca, saturación y temperatura.</p>
+            </div>
+
+            <!-- Servicio 2 -->
+            <div class="service-card bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center">
+                <div class="w-16 h-16 bg-blue-50 text-blue-500 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fa-solid fa-droplet text-3xl"></i>
+                </div>
+                <h4 class="text-xl font-bold mb-3">Control de HGT</h4>
+                <p class="text-slate-500">Control de glucemia capilar para pacientes con requerimientos metabólicos o diabetes.</p>
+            </div>
+
+            <!-- Servicio 3 - Modificado según solicitud -->
+            <div class="service-card bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center">
+                <div class="w-16 h-16 bg-green-50 text-green-500 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fa-solid fa-kit-medical text-3xl"></i>
+                </div>
+                <h4 class="text-xl font-bold mb-3">Curaciones y cuidado de pacientes posoperatorios</h4>
+                <p class="text-slate-500">Manejo de heridas, drenajes y seguimiento integral post-quirúrgico en el hogar.</p>
+            </div>
+
+            <!-- Servicio 4 -->
+            <div class="service-card bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center">
+                <div class="w-16 h-16 bg-orange-50 text-orange-500 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fa-solid fa-person-cane text-3xl"></i>
+                </div>
+                <h4 class="text-xl font-bold mb-3">Adultos Mayores</h4>
+                <p class="text-slate-500">Cuidado especializado y vigilancia clínica continua para el bienestar del adulto mayor.</p>
+            </div>
+
+            <!-- Servicio 5 - Icono modificado a Bomba de Infusión -->
+            <div class="service-card bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center">
+                <div class="w-16 h-16 bg-cyan-50 text-cyan-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <div class="relative">
+                        <i class="fa-solid fa-display text-3xl"></i>
+                        <i class="fa-solid fa-droplet text-xs absolute top-1 right-2 animate-pulse"></i>
+                    </div>
+                </div>
+                <h4 class="text-xl font-bold mb-3">Alimentación Enteral</h4>
+                <p class="text-slate-500">Administración y control estricto de alimentación por sonda nasogástrica o botón gástrico.</p>
+            </div>
+
+            <!-- Servicio 6 - Icono modificado a Lapicera/Registro -->
+            <div class="service-card bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center">
+                <div class="w-16 h-16 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fa-solid fa-pen-to-square text-3xl"></i>
+                </div>
+                <h4 class="text-xl font-bold mb-3">Control de Diuresis</h4>
+                <p class="text-slate-500">Manejo de sonda vesical y registro estricto de balance hídrico para prevenir complicaciones.</p>
+            </div>
+
+            <!-- Servicio 7 -->
+            <div class="service-card bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center">
+                <div class="w-16 h-16 bg-purple-50 text-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fa-solid fa-syringe text-3xl"></i>
+                </div>
+                <h4 class="text-xl font-bold mb-3">Inyectables</h4>
+                <p class="text-slate-500">Aplicación de medicación intramuscular o subcutánea (únicamente con receta médica).</p>
+            </div>
+
+            <!-- Servicio 8 -->
+            <div class="service-card bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center">
+                <div class="w-16 h-16 bg-teal-50 text-teal-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fa-solid fa-soap text-3xl"></i>
+                </div>
+                <h4 class="text-xl font-bold mb-3">Higiene y Confort</h4>
+                <p class="text-slate-500">Baño en cama y técnicas de movilización para mantener la integridad cutánea.</p>
+            </div>
+
+            <!-- Servicio 9 -->
+            <div class="service-card bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center">
+                <div class="w-16 h-16 bg-slate-50 text-slate-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fa-solid fa-graduation-cap text-3xl"></i>
+                </div>
+                <h4 class="text-xl font-bold mb-3">Educación Sanitaria</h4>
+                <p class="text-slate-500">Capacitación al entorno familiar sobre el manejo de la patología y autocuidados.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-16 px-6 text-center">
+        <h3 class="text-white text-2xl font-bold mb-2">Lic. Pablo Puerta Basaldúa</h3>
+        <p class="text-blue-400 font-bold mb-8 text-lg">Matrícula Nacional N° 72100</p>
+        <div class="flex justify-center gap-8 mb-10 text-3xl opacity-20">
+            <i class="fa-solid fa-house-chimney-medical"></i>
+            <i class="fa-solid fa-briefcase-medical"></i>
+            <i class="fa-solid fa-user-nurse"></i>
+        </div>
+        <p class="text-xs uppercase tracking-widest">© 2026 | Buenos Aires, Argentina</p>
+    </footer>
+
+    <!-- Botón de WhatsApp -->
+    <a href="https://wa.me/5491141917265?text=Hola%20Lic.%20Pablo%20Puerta,%20quisiera%20consultar%20por%20sus%20servicios%20de%20enfermer%C3%ADa." target="_blank" class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span class="font-bold">Su consulta no molesta</span>
+    </a>
+
+</body>
+</html>
